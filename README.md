@@ -6,24 +6,20 @@
 
 | 入口 | 使用备注 |
 |---|---|
-| [白鲸体育直播](http://baijingtiyuzhibo.cn/) | 凌晨档线路比较稳 |
-| [聚风直播](http://jufengzhibo.cn/) | 集锦更新快 |
-| [百度体育](http://baidutiyu.cn/) | 赛程表规整 |
-| [007直播](http://007zhiboa.cn/) | 手机端排版舒服 |
-| [百度新球体育](http://baiduxinqiutiyu.cn/) | 文字直播刷新及时 |
-| [猎鹰直播](http://lieyingzhiboa.cn/) | 回放按日期归档 |
-| [直播体育平台](http://zhibotiyupingtai.cn/) | 解说版本全 |
-| [猎豹直播](http://liebaozhiboa.cn/) | 高峰期不容易挤 |
-| [直播伴吧](http://zhibobanba.cn/) | 数据面板直观 |
-| [慧星直播](http://huixingzhibo.cn/) | 开球提醒好用 |
-| [看球体育](http://kanqiutiyua.cn/) | 老牌入口广告少 |
-| [飞鱼直播](http://feiyuzhiboa.cn/) | 备用线路多 |
-| [竞技体育](http://jingjitiyua.cn/) | NBA 分区全 |
-| [海马直播](http://haimazhiboa.cn/) | 中超国足场次全 |
-| [章鱼体育](http://zhangyutiyua.cn/) | CBA 晚间档稳 |
-| [188直播](http://188zhiboa.cn/) | 世界杯专题全 |
-| [第一体育](http://diyitiyua.cn/) | 比分页清爽 |
-| [飞马直播](http://feimazhibo.cn/) | 加载速度快 |
+| [虎扑体育](http://huputiyua.cn/) | 凌晨档线路比较稳 |
+| [亚冠雪莲直播](http://ygxlzb.cn/) | 集锦更新快 |
+| [企鹅直播](http://qiezhibob.cn/) | 赛程表规整 |
+| [优酷直播](http://youkuzhibo.cn/) | 手机端排版舒服 |
+| [足球互动直播](http://zuqiuhudongzhibo.cn/) | 文字直播刷新及时 |
+| [足球体育](http://zuqiutiyua.cn/) | 回放按日期归档 |
+| [体育吧直播吧](http://tiyubazhiboba.cn/) | 解说版本全 |
+| [足球直播吧](http://zuqiuzhibob.cn/) | 高峰期不容易挤 |
+| [体育赛事直播](http://tiyusaishizhiboa.cn/) | 数据面板直观 |
+| [雨燕直播](http://yuyanzhibob.cn/) | 开球提醒好用 |
+| [雨燕足球直播](http://yuyanzuqiuzhiboa.cn/) | 老牌入口广告少 |
+| [金球直播](http://jinqiuzhiboa.cn/) | 备用线路多 |
+| [南方体育](http://nanfangtiyu.cn/) | NBA 分区全 |
+| [南阳绿茵体育](http://nanyanglvyintiyu.cn/) | 中超国足场次全 |
 
 ## 使用说明
 
